@@ -1,6 +1,6 @@
 # Leandro Gabriel, technical writing portfolio
 
-Portfolio of **Leandro Gabriel Oliveira de Souza**, senior technical writer. For 6+ years I've written API references, integration guides, and support documentation for Itaú (the PIX instant-payments APIs), Sephora LATAM, L'Oréal France, and Crane Worldwide.
+Portfolio of **Leandro Gabriel Oliveira de Souza**, senior technical writer. For 7+ years I've written API references, integration guides, SOPs, and support documentation for Itaú (the PIX instant-payments APIs), Sephora LATAM, L'Oréal France, and now a global logistics company, where I also build the AI tooling the documentation team writes with.
 
 **Live site:** https://l-g99921.github.io/tw-portfolio/
 
@@ -19,6 +19,7 @@ Built with [Docusaurus 3](https://docusaurus.io/) and deployed to GitHub Pages.
 | [BillSense AI](https://l-g99921.github.io/tw-portfolio/docs/billsense-ai/overview) | Explanation, how-to, reference | Documentation of an AI feature for the agents who support it |
 | [Data dictionary](https://l-g99921.github.io/tw-portfolio/docs/data-dictionary) | Reference | Where each data set lives, by integration type |
 | [PIX](https://l-g99921.github.io/tw-portfolio/docs/pix/about-pix) | All four | Explanation, tutorial, how-to, and API reference for PIX |
+| [Case study: SOP knowledge base for logistics](https://l-g99921.github.io/tw-portfolio/docs/case-studies/logistics-sop-knowledge-base) | Explanation | Restructuring operational SOPs into modular articles, and the Claude skills and Python checks behind it |
 | [Writing guideline](https://l-g99921.github.io/tw-portfolio/docs/writing-guideline) | Reference | The site's style guide |
 | [Architecture decisions](https://l-g99921.github.io/tw-portfolio/docs/adr) | Explanation | Why the site is built the way it is |
 

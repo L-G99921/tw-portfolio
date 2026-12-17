@@ -195,6 +195,7 @@
   grid-template-columns: repeat(4, minmax(0, 1fr));
   gap: 1.5rem;
 }
+.resultsThree { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 .results li { display: grid; gap: 0.35rem; align-content: start; padding-left: 1rem; border-left: 2px solid var(--lg-accent); }
 .results strong { font-size: clamp(1.4rem, 2.4vw, 1.75rem); letter-spacing: -0.02em; color: var(--lg-heading); font-weight: 650; }
 .results span { font-size: 0.9rem; color: var(--lg-muted); line-height: 1.5; }
@@ -239,7 +240,7 @@
   .results { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 @media (max-width: 600px) {
-  .samples, .principles, .results { grid-template-columns: 1fr; }
+  .samples, .principles, .results, .resultsThree { grid-template-columns: 1fr; }
   .liveCode { min-height: 0; font-size: 0.75rem; }
   .btn { flex: 1 1 auto; }
 }
