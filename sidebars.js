@@ -125,6 +125,11 @@ const sidebars = {
     },
     {
       type: 'category',
+      label: 'Case studies',
+      items: [{type: 'doc', id: 'case-studies/logistics-sop-knowledge-base', label: 'SOP knowledge base for logistics'}],
+    },
+    {
+      type: 'category',
       label: 'How I write',
       items: [
         {type: 'doc', id: 'writing-guideline', label: 'Writing guideline'},

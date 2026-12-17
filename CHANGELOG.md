@@ -12,6 +12,20 @@ URL changes are always called out under a **Changed** subsection so that anyone 
 
 ## [Unreleased]
 
+## [1.3.0] - 2026-12-17
+
+Current work, anonymized.
+
+### Added
+
+- Case study page: `docs/case-studies/logistics-sop-knowledge-base.md`, in a new **Case studies** sidebar category. Client names and internal figures are left out.
+- Home page section **Now: SOP knowledge bases and AI tooling**, with three figures and a link to the case study.
+
+### Changed
+
+- Home page hero, README, and `llms.txt`: title now includes AI workflow work, experience is 7+ years, SOPs are listed with the other document types, and the current client is described as a global logistics company.
+- Methodology page: the row for the current role no longer names the client or the contracting company.
+
 ## [1.2.0] - 2026-10-13
 
 A redesign, a working API sandbox, and a full content review. The review rewrote copy that read as generated, and fixed technical errors found along the way.

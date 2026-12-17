@@ -76,18 +76,50 @@ function LiveRequest() {
 
 /* ---------- Sections ---------- */
 
+function CurrentWork() {
+  const items = [
+    {n: '10+', l: 'operational programs whose SOPs I migrated into modular, task-based articles'},
+    {n: '25+', l: 'work instructions written from recorded walkthroughs and checked frame by frame'},
+    {n: '13+', l: 'Claude skills I maintain for the whole documentation team'},
+  ];
+  return (
+    <section className={styles.section}>
+      <div className="container">
+        <div className={styles.sectionHead}>
+          <h2>Now: SOP knowledge bases and AI tooling</h2>
+          <p>
+            Since February 2026 I've worked as a contract technical writer for a global logistics
+            company. I turn long PDF and Word SOPs into modular, task-based articles, and I maintain
+            the Claude skills and Python checks the team uses to write and audit them.{' '}
+            <Link to="/docs/case-studies/logistics-sop-knowledge-base">Read the case study</Link>
+          </p>
+        </div>
+        <ul className={`${styles.results} ${styles.resultsThree}`}>
+          {items.map((i) => (
+            <li key={i.n}>
+              <strong>{i.n}</strong>
+              <span>{i.l}</span>
+            </li>
+          ))}
+        </ul>
+      </div>
+    </section>
+  );
+}
+
 function Hero() {
   return (
     <header className={styles.hero}>
       <div className={`container ${styles.heroGrid}`}>
         <div>
-          <p className={styles.eyebrow}>Senior Technical Writer · João Pessoa, Brazil</p>
-          <h1 className={styles.heroTitle}>Documentation for APIs, payments, and data platforms</h1>
+          <p className={styles.eyebrow}>Senior Technical Writer &amp; AI Workflow Specialist · João Pessoa, Brazil</p>
+          <h1 className={styles.heroTitle}>Documentation for APIs, payments, and logistics operations</h1>
           <p className={styles.heroLead}>
-            I'm Leandro Gabriel. For 6+ years I've written API references, integration guides, and
-            support docs for Itaú (the PIX instant-payments APIs), Sephora LATAM, L'Oréal France, and
-            Crane Worldwide. This site is my portfolio, built the way I build docs: in Git, linted in
-            CI, and generated from OpenAPI where it can be.
+            I'm Leandro Gabriel. For 7+ years I've written API references, integration guides, SOPs,
+            and support docs for Itaú (the PIX instant-payments APIs), Sephora LATAM, L'Oréal France,
+            and now a global logistics company, where I also build the AI tooling my team writes with.
+            This site is my portfolio, built the way I build docs: in Git, linted in CI, and generated
+            from OpenAPI where it can be.
           </p>
           <div className={styles.ctas}>
             <Link className={`${styles.btn} ${styles.btnPrimary}`} to="/docs">
@@ -147,7 +179,7 @@ function Samples() {
 
 function Results() {
   const items = [
-    {n: '6+', l: 'years writing enterprise documentation'},
+    {n: '7+', l: 'years writing enterprise documentation'},
     {n: '75%', l: 'less rework after moving Sephora LATAM docs to modular content'},
     {n: '3.8 → 4.6', l: 'developer satisfaction with the docs at Itaú, out of 5, in six months'},
     {n: 'PT · EN · ES', l: 'languages I write and review in'},
@@ -222,9 +254,10 @@ export default function Home() {
   return (
     <Layout
       title="Senior Technical Writer"
-      description="Leandro Gabriel, senior technical writer. API references, integration guides, and docs-as-code for fintech, retail, and data platforms.">
+      description="Leandro Gabriel, senior technical writer. API references, SOP knowledge bases, AI documentation tooling, and docs-as-code for fintech, retail, logistics, and data platforms.">
       <Hero />
       <main>
+        <CurrentWork />
         <Samples />
         <Results />
         <Method />

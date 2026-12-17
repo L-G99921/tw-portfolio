@@ -1,6 +1,6 @@
 # Leandro Gabriel, technical writing portfolio
 
-> Portfolio of Leandro Gabriel Oliveira de Souza, senior technical writer with 6+ years of experience writing API references, integration guides, and support documentation for Itaú (PIX APIs), Sephora LATAM, L'Oréal France, and Crane Worldwide.
+> Portfolio of Leandro Gabriel Oliveira de Souza, senior technical writer and AI workflow specialist with 7+ years of experience writing API references, integration guides, SOPs, and support documentation for Itaú (PIX APIs), Sephora LATAM, L'Oréal France, and a global logistics company.
 
 The site has two projects. EnergyGrid is a fictional utility platform documented for three audiences: backend engineers, people installing hardware at home, and support agents. PIX is a documentation set for Brazil's instant-payments system with one page of each Diátaxis type. Every page is one Diátaxis type: tutorial, how-to guide, reference, or explanation. Prose follows the Google developer documentation style guide, checked in CI by Vale.
 
@@ -13,6 +13,10 @@ The full text of every page below is in [llms-full.txt](https://l-g99921.github.
 - [Writing guideline](https://l-g99921.github.io/tw-portfolio/docs/writing-guideline): The site's style guide: voice, tone, words to avoid, formatting, and a pre-publication checklist. (Reference)
 - [Architecture decision records](https://l-g99921.github.io/tw-portfolio/docs/adr): The tooling and content decisions behind the site, one page each. (Explanation)
 - [Using these docs with AI](https://l-g99921.github.io/tw-portfolio/docs/using-these-docs-with-ai): How the site is structured for chatbots and retrieval pipelines. (Explanation)
+
+## Case studies
+
+- [SOP knowledge base for logistics](https://l-g99921.github.io/tw-portfolio/docs/case-studies/logistics-sop-knowledge-base): Restructuring operational SOPs into modular articles, and the Claude skills and Python checks the documentation team uses. Client details are anonymized. (Explanation)
 
 ## EnergyGrid (fictional utility platform)
 
